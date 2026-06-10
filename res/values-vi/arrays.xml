@@ -22,6 +22,7 @@
 		<item>יידיש (Yidish)</item>
 		<item>العربية (Arabic)</item>
 		<item>Tiếng Việt (Vietnamese)</item>
+		<item>Nederlands (Dutch)</item>
 	</string-array>
 	<!--pref_lang_titles pair with pref_lang_values -->
 	<integer-array translatable="false" name="pref_lang_values">
@@ -35,6 +36,7 @@
 		<item>@integer/LANG_YI</item>
 		<item>@integer/LANG_AR</item>
 		<item>@integer/LANG_VI</item>
+		<item>@integer/LANG_NL</item>
 	</integer-array>
 
 	<string-array name="capsMode">

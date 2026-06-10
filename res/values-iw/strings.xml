@@ -84,7 +84,7 @@
 	<string name="next">הבא</string>
     <string name="keyboard_Manger">הגדרה</string>
     <string name="about">אודות</string>
-    <string name="pref_loaduserdictdesc">אחסון מקומי/QinBoardT9/user.lang.dict (lang: en/ru/de/fr/it/uk/he)</string>
+    <string name="pref_loaduserdictdesc">אחסון מקומי/QinBoardT9/user.lang.dict (lang: en/ru/de/fr/it/uk/he/yi/ar/vi/nl)</string>
 	<string name="help">help_iw.txt</string>
 	<string name="manual">מדריך למשתמש</string>
 	<string name="keyboard_settings">הפעל את Qinboard T9 כשיטת קלט</string>

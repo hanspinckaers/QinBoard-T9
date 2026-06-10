@@ -41,7 +41,7 @@
     <string name="pref_github">Github</string>
     <string name="pref_loaddict">Tải từ điển</string>
     <string name="pref_loaduserdict">Tải từ điển cá nhân</string>
-    <string name="pref_loaduserdictdesc">internal storage/QinBoardT9/user.lang.dict (lang: en/ru/de/fr/it/uk/he/yi/ar/vi)</string>
+    <string name="pref_loaduserdictdesc">internal storage/QinBoardT9/user.lang.dict (lang: en/ru/de/fr/it/uk/he/yi/ar/vi/nl)</string>
     <string name="pref_nukedict">Đặt lại từ điển</string>
     <string name="pref_backupdict">Sao lưu từ điển</string>
     <string name="pref_restoredict">Khôi phục từ điển</string>

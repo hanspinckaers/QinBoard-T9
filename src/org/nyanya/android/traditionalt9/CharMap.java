@@ -205,6 +205,7 @@ public class CharMap {
 		viMap.put('ý', 8); viMap.put('ỳ', 8); viMap.put('ỷ', 8); viMap.put('ỹ', 8); viMap.put('ỵ', 8);
 
 		CHARTABLE.add(9, Collections.unmodifiableMap(viMap));
+		CHARTABLE.add(10, Collections.unmodifiableMap(endefritmap));
 	}
 
 	protected static final char[][] ENT9TABLE = { { '0', '+' },
@@ -303,6 +304,8 @@ public class CharMap {
 			{' ', '\n'}, {' ', '0', '+'}, {'\n'}
 	}; // LAST TWO SPACE ON 0
 
+	protected static final char[][] NLT9TABLE = DET9TABLE;
+
 	protected static final char[][] VIALT = {
 			{'a', 'á', 'à', 'ả', 'ã', 'ạ'}, {'A', 'Á', 'À', 'Ả', 'Ã', 'Ạ'},
 			{'ă', 'ắ', 'ằ', 'ẳ', 'ẵ', 'ặ'}, {'Ă', 'Ắ', 'Ằ', 'Ẳ', 'Ẵ', 'Ặ'},
@@ -319,7 +322,7 @@ public class CharMap {
 			{'y', 'ý', 'ỳ', 'ỷ', 'ỹ', 'ỵ'}, {'Y', 'Ý', 'Ỳ', 'Ỷ', 'Ỹ', 'Ỵ'}
 	};
 
-	protected static final char[][][] T9TABLE = { ENT9TABLE, RUT9TABLE, DET9TABLE, FRT9TABLE, ITT9TABLE, UKT9TABLE, HET9TABLE, YIT9TABLE, ART9TABLE, VIT9TABLE };
+	protected static final char[][][] T9TABLE = { ENT9TABLE, RUT9TABLE, DET9TABLE, FRT9TABLE, ITT9TABLE, UKT9TABLE, HET9TABLE, YIT9TABLE, ART9TABLE, VIT9TABLE, NLT9TABLE };
 
 	// last 2 don't matter, are for spaceOnZero extra 'slots' 0 position, and 10 position
 	protected static final int[] ENT9CAPSTART = { 0, 0, 3, 3, 3, 3, 3, 4, 3, 4, 0,	 0, 0 };
@@ -332,7 +335,8 @@ public class CharMap {
 	protected static final int[] YIT9CAPSTART = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,	 0, 0 }; // no CAPS on Yidish
 	protected static final int[] ART9CAPSTART = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,	 0, 0 }; // no CAPS on Yidish
 	protected static final int[] VIT9CAPSTART = { 0, 0, 5, 5, 3, 3, 5, 4, 4, 4, 0,	 0, 0 };
-	protected static final int[][] T9CAPSTART = {ENT9CAPSTART, RUT9CAPSTART, DET9CAPSTART, FRT9CAPSTART, ITT9CAPSTART, UKT9CAPSTART, HET9CAPSTART, YIT9CAPSTART, ART9CAPSTART, VIT9CAPSTART};
+	protected static final int[] NLT9CAPSTART = DET9CAPSTART;
+	protected static final int[][] T9CAPSTART = {ENT9CAPSTART, RUT9CAPSTART, DET9CAPSTART, FRT9CAPSTART, ITT9CAPSTART, UKT9CAPSTART, HET9CAPSTART, YIT9CAPSTART, ART9CAPSTART, VIT9CAPSTART, NLT9CAPSTART};
 
 	protected static String getStringSequence(String word, LANGUAGE lang) {
 		StringBuilder seq = new StringBuilder();

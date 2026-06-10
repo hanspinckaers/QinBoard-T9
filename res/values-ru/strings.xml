@@ -41,7 +41,7 @@
     <string name="pref_github">Github</string>
     <string name="pref_loaddict">Загрузить словарь</string>
     <string name="pref_loaduserdict">Загрузить пользовательский словарь</string>
-    <string name="pref_loaduserdictdesc">internal storage/QinBoardT9/user.lang.dict (lang: en/ru/de/fr/it/uk/he)</string>
+    <string name="pref_loaduserdictdesc">internal storage/QinBoardT9/user.lang.dict (lang: en/ru/de/fr/it/uk/he/yi/ar/vi/nl)</string>
     <string name="pref_nukedict">Удалить словарь</string>
     <string name="pref_backupdict">Сохранить словарь</string>
     <string name="pref_restoredict">Восстановить словарь</string>

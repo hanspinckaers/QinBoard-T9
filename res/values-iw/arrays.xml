@@ -18,7 +18,11 @@
 		<item>Français (צרפתית)</item>
 		<item>Italiano (איטלקית)</item>
 		<item>українська (אוקראינית)</item>
-		<item>עברית</item>		
+		<item>עברית</item>
+		<item>יידיש (יידיש)</item>
+		<item>العربية (ערבית)</item>
+		<item>Tiếng Việt (ויאטנמית)</item>
+		<item>Nederlands (הולנדית)</item>
 	</string-array>
 	<!--pref_lang_titles pair with pref_lang_values -->
 	<integer-array translatable="false" name="pref_lang_values">
@@ -28,7 +32,11 @@
 		<item>@integer/LANG_FR</item>
 		<item>@integer/LANG_IT</item>
 		<item>@integer/LANG_UK</item>
-		<item>@integer/LANG_HE</item>		
+		<item>@integer/LANG_HE</item>
+		<item>@integer/LANG_YI</item>
+		<item>@integer/LANG_AR</item>
+		<item>@integer/LANG_VI</item>
+		<item>@integer/LANG_NL</item>
 	</integer-array>
 
 	<string-array name="capsMode">

@@ -11,13 +11,14 @@ public class LangHelper {
 	protected static final Locale YIDISH = new Locale("yi","IL");
 	protected static final Locale ARABIC = new Locale("ar","JO");
 	protected static final Locale VIETNAMESE = new Locale("vi","VN");
+	protected static final Locale DUTCH = new Locale("nl","NL");
 	public enum LANGUAGE {
 		// MAKE SURE THESE MATCH WITH values/const.xml
 		// (index, id) Where index is index in arrays like LOCALES and MUST increment and MUST be in
 		// the same order as arrays.xml/pref_lang_values, and id is the identifier used in
 		// the database and such. id should never change unless database update is done.
 		// id MUST increment in doubles (as the enabled languages are stored as an integer)
-		NONE(-1, -1), EN(0,1), RU(1,2), DE(2,4), FR(3,8), IT(4,16), UK(5,32), HE(6,64), YI(7,128), AR(8,256), VI(9,512);
+		NONE(-1, -1), EN(0,1), RU(1,2), DE(2,4), FR(3,8), IT(4,16), UK(5,32), HE(6,64), YI(7,128), AR(8,256), VI(9,512), NL(10,1024);
 		public final int index;
 		public final int id;
 		// lookup map
@@ -30,7 +31,7 @@ public class LangHelper {
 		public static LANGUAGE get(int i) { return lookup.get(i);}
 	}
 
-	protected static final Locale[] LOCALES = {Locale.ENGLISH, RUSSIAN, Locale.GERMAN, Locale.FRENCH, Locale.ITALIAN, UKRAINIAN, HEBREW, YIDISH, ARABIC, VIETNAMESE};
+	protected static final Locale[] LOCALES = {Locale.ENGLISH, RUSSIAN, Locale.GERMAN, Locale.FRENCH, Locale.ITALIAN, UKRAINIAN, HEBREW, YIDISH, ARABIC, VIETNAMESE, DUTCH};
 
 	public static final int LANG_DEFAULT = LANGUAGE.EN.id;
 
@@ -108,6 +109,12 @@ public class LangHelper {
 						// Vietnamese resources
 						{R.drawable.ime_vi_lang_lower, R.drawable.ime_vi_lang_single, R.drawable.ime_vi_lang_upper},
 						{R.drawable.ime_vi_text_lower, R.drawable.ime_vi_text_single, R.drawable.ime_vi_text_upper},
+						{R.drawable.ime_number},
+				},
+				{
+						// Dutch resources
+						{R.drawable.ime_nl_lang_lower, R.drawable.ime_nl_lang_single, R.drawable.ime_nl_lang_upper},
+						{R.drawable.ime_en_text_lower, R.drawable.ime_en_text_single, R.drawable.ime_en_text_upper},
 						{R.drawable.ime_number},
 				},
 	    };

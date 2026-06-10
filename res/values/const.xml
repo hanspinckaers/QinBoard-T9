@@ -11,6 +11,7 @@
 	<integer name="LANG_YI">128</integer>
 	<integer name="LANG_AR">256</integer>
 	<integer name="LANG_VI">512</integer>
+	<integer name="LANG_NL">1024</integer>
 
 
 	<integer name="INPUT_DICT">0</integer>
